@@ -5,6 +5,7 @@ import SiteFooter from '../components/SiteFooter'
 import SearchBar from '../components/SearchBar'
 import EventCard from '../components/EventCard'
 import HeroCarousel from '../components/HeroCarousel'
+import FeedbackForm from '../components/FeedbackForm'
 import Icon from '../components/Icon'
 import { CATEGORIES, NEWS } from '../data/events'
 import { useEvents } from '../context/EventsContext'
@@ -97,6 +98,8 @@ export default function Home() {
             ))}
           </div>
         </section>
+
+        <FeedbackForm pageId="home" />
       </main>
 
       <SiteFooter />

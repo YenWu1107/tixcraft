@@ -34,6 +34,7 @@ INSTALLED_APPS = [
     "django.contrib.staticfiles",
     "accounts",
     "events",
+    "research",
 ]
 
 # 自訂會員 model，一定要在第一次 migrate 前設定

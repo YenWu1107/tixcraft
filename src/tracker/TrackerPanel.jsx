@@ -55,13 +55,13 @@ export default function TrackerPanel() {
   return (
     <aside data-tracker-ui className={styles.panel} aria-label="操作紀錄測試工具列">
       <div className={styles.head}>
-        <strong>Week 10 操作紀錄</strong>
+        <strong>Week 11 操作紀錄</strong>
         <button type="button" className={styles.close} onClick={() => setOpen(false)} aria-label="收合">
           ✕
         </button>
       </div>
       <p className={styles.note}>
-        教學用：紀錄只暫存在這個分頁的 sessionStorage，不會上傳。不記錄搜尋原文、Email、密碼。
+        教學用：按「開始測試」後，操作會暫存在分頁並上傳到資料庫（Neon）。不記錄搜尋原文、Email、密碼。
       </p>
       <div className={styles.status}>
         <span className={`${styles.dot} ${enabled ? styles.on : ''}`} aria-hidden="true" />
