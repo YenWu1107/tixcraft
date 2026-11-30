@@ -17,10 +17,15 @@ export default function Login() {
   const { state } = useLocation()
   const from = state?.from
   const inPurchase = !from
-  const { login } = useAuth()
+  const { login, register } = useAuth()
+  const [mode, setMode] = useState('login') // 'login' | 'register'
+  const isRegister = mode === 'register'
   const [identifier, setIdentifier] = useState('')
   const [password, setPassword] = useState('')
   const [error, setError] = useState('')
+  const [confirmPassword, setConfirmPassword] = useState('')
+  const [nickname, setNickname] = useState('')
+  const [phone, setPhone] = useState('')
   const [busy, setBusy] = useState(false)
   const left = useHoldCountdown()
 
@@ -31,6 +36,36 @@ export default function Login() {
     document.addEventListener('keydown', onKey)
     return () => document.removeEventListener('keydown', onKey)
   })
+
+  const switchMode = (next) => {
+    setMode(next)
+    setError('')
+    setPassword('')
+    setConfirmPassword('')
+  }
+
+  // 註冊：成功後直接登入，使用者不用再回頭登入一次，購票流程也不會中斷
+  const submitRegister = async (e) => {
+    e.preventDefault()
+    setError('')
+    if (password !== confirmPassword) {
+      UITracker.track('form_invalid', 'confirmPassword', { reason: 'password_mismatch' })
+      setError('兩次輸入的密碼不一致')
+      return
+    }
+    UITracker.track('form_validated', 'registerForm')
+    setBusy(true)
+    try {
+      const email = identifier.trim()
+      await register({ email, password, nickname: nickname.trim(), phone: phone.trim() })
+      await login(email, password)
+      navigate(from ?? '/payment')
+    } catch (err) {
+      setError(err.message)
+    } finally {
+      setBusy(false)
+    }
+  }
 
   const submit = async (e) => {
     e.preventDefault()
@@ -76,8 +111,12 @@ export default function Login() {
             <div className={styles.lockIcon}>
               <Icon name="lock" size={28} />
             </div>
-            <h2 id="login-title" className={styles.h2}>{inPurchase ? '登入以保障你的票券' : '登入 tixcraft'}</h2>
-            {inPurchase ? (
+            <h2 id="login-title" className={styles.h2}>{isRegister ? '註冊 tixcraft 會員' : inPurchase ? '登入以保障你的票券' : '登入 tixcraft'}</h2>
+            {isRegister ? (
+              <p className={styles.lead}>
+                {inPurchase ? '註冊完成後會自動登入並回到付款頁，票券保留時間不受影響。' : '註冊後即可購票、設定開賣提醒與查詢訂單。'}
+              </p>
+            ) : inPurchase ? (
               <>
                 <p className={styles.lead}>
                   票券已為你保留。登入後會自動回到付款頁，
@@ -94,39 +133,74 @@ export default function Login() {
             )}
           </div>
 
-          <ul className={styles.benefits}>
-            {BENEFITS.map((b) => (
-              <li key={b}>
-                <Icon name="check" size={18} strokeWidth={2.2} color="var(--green)" style={{ flex: '0 0 auto', marginTop: 1 }} />
-                {b}
-              </li>
-            ))}
-          </ul>
+          {!isRegister && (
+            <ul className={styles.benefits}>
+              {BENEFITS.map((b) => (
+                <li key={b}>
+                  <Icon name="check" size={18} strokeWidth={2.2} color="var(--green)" style={{ flex: '0 0 auto', marginTop: 1 }} />
+                  {b}
+                </li>
+              ))}
+            </ul>
+          )}
 
-          <form onSubmit={submit} className={styles.form}>
-            <label className={styles.field}>
-              Email 或手機號碼
-              <input type="text" value={identifier} onChange={(e) => setIdentifier(e.target.value)} autoComplete="username" className={styles.input} />
-            </label>
-            <label className={styles.field}>
-              <span className={styles.fieldRow}>
-                <span>密碼</span>
-                <a href="#" className={styles.forgot}>忘記密碼？</a>
-              </span>
-              <input type="password" value={password} onChange={(e) => setPassword(e.target.value)} autoComplete="current-password" className={styles.input} autoFocus />
-            </label>
-            {error && <p role="alert" style={{ color: '#d33', fontSize: 14, margin: 0 }}>{error}</p>}
-            <button type="submit" disabled={busy} className={`btn-primary ${styles.submit}`}>
-              {inPurchase ? '登入並繼續付款' : '登入'}
-            </button>
-          </form>
+          {isRegister ? (
+            <form onSubmit={submitRegister} className={styles.form}>
+              <label className={styles.field}>
+                Email（作為登入帳號）
+                <input type="email" required value={identifier} onChange={(e) => setIdentifier(e.target.value)} autoComplete="email" className={styles.input} autoFocus />
+              </label>
+              <label className={styles.field}>
+                密碼
+                <input type="password" required value={password} onChange={(e) => setPassword(e.target.value)} autoComplete="new-password" className={styles.input} />
+              </label>
+              <label className={styles.field}>
+                確認密碼
+                <input type="password" required value={confirmPassword} onChange={(e) => setConfirmPassword(e.target.value)} autoComplete="new-password" className={styles.input} />
+              </label>
+              <label className={styles.field}>
+                暱稱（選填）
+                <input type="text" value={nickname} onChange={(e) => setNickname(e.target.value)} autoComplete="nickname" className={styles.input} />
+              </label>
+              <label className={styles.field}>
+                手機號碼（選填）
+                <input type="tel" value={phone} onChange={(e) => setPhone(e.target.value)} autoComplete="tel" className={styles.input} />
+              </label>
+              {error && <p role="alert" style={{ color: '#d33', fontSize: 14, margin: 0 }}>{error}</p>}
+              <button type="submit" disabled={busy} className={`btn-primary ${styles.submit}`}>
+                {busy ? '註冊中…' : inPurchase ? '註冊並繼續付款' : '註冊'}
+              </button>
+            </form>
+          ) : (
+            <form onSubmit={submit} className={styles.form}>
+              <label className={styles.field}>
+                Email 或手機號碼
+                <input type="text" value={identifier} onChange={(e) => setIdentifier(e.target.value)} autoComplete="username" className={styles.input} />
+              </label>
+              <label className={styles.field}>
+                <span className={styles.fieldRow}>
+                  <span>密碼</span>
+                  <a href="#" className={styles.forgot}>忘記密碼？</a>
+                </span>
+                <input type="password" value={password} onChange={(e) => setPassword(e.target.value)} autoComplete="current-password" className={styles.input} autoFocus />
+              </label>
+              {error && <p role="alert" style={{ color: '#d33', fontSize: 14, margin: 0 }}>{error}</p>}
+              <button type="submit" disabled={busy} className={`btn-primary ${styles.submit}`}>
+                {inPurchase ? '登入並繼續付款' : '登入'}
+              </button>
+            </form>
+          )}
 
-          <div className={styles.or}>
-            <span />或<span />
-          </div>
-          <button type="button" className={styles.google}>使用 Google 帳號繼續</button>
           <p className={styles.signup}>
-            還不是會員？<a href="#">30 秒完成註冊</a>
+            {isRegister ? (
+              <>
+                已經是會員？<button type="button" className={styles.linkBtn} onClick={() => switchMode('login')}>返回登入</button>
+              </>
+            ) : (
+              <>
+                還不是會員？<button type="button" className={styles.linkBtn} onClick={() => switchMode('register')}>30 秒完成註冊</button>
+              </>
+            )}
           </p>
         </section>
       </div>

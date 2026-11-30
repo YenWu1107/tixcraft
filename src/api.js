@@ -9,6 +9,6 @@ export async function api(path, { method = 'GET', data } = {}) {
     body: data ? JSON.stringify(data) : undefined,
   })
   const json = await res.json().catch(() => ({}))
-  if (!res.ok) throw new Error(json.error || '發生錯誤，請稍後再試')
+  if (!res.ok) throw new Error(json.error || json.message || '發生錯誤，請稍後再試')
   return json
 }

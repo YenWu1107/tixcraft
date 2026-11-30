@@ -16,10 +16,13 @@ export function AuthProvider({ children }) {
     const d = await api('/auth/login', { method: 'POST', data: { identifier, password } })
     setUser(d.user)
   }
+  const register = async ({ email, password, nickname, phone }) => {
+    await api('/auth/register', { method: 'POST', data: { email, password, nickname, phone } })
+  }
   const logout = async () => {
     await api('/auth/logout', { method: 'POST' })
     setUser(null)
   }
 
-  return <AuthContext.Provider value={{ user, ready, login, logout }}>{children}</AuthContext.Provider>
+  return <AuthContext.Provider value={{ user, ready, login, register, logout }}>{children}</AuthContext.Provider>
 }

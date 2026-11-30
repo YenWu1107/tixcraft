@@ -1,9 +1,12 @@
 import json
+import logging
 from django.http import JsonResponse
 from django.views.decorators.csrf import csrf_exempt
 from django.contrib.auth import authenticate, login, logout, get_user_model
+from django.db import transaction
 
 User = get_user_model()
+logger = logging.getLogger(__name__)
 
 # 1. 註冊 API
 @csrf_exempt
@@ -11,32 +14,36 @@ def register_view(request):
     if request.method == 'POST':
         try:
             data = json.loads(request.body)
-            email = data.get('email')
+            email = (data.get('email') or '').strip()
             password = data.get('password')
-            nickname = data.get('nickname', '')
-            phone = data.get('phone', '')
+            nickname = (data.get('nickname') or '').strip()
+            # 手機是選填：空白要存成 NULL。phone 欄位有 unique 限制，
+            # 存成空字串的話，第二個沒填手機的人就會撞到唯一值錯誤（500）
+            phone = (data.get('phone') or '').strip() or None
 
             if not email or not password:
                 return JsonResponse({'message': '請填寫完整的 Email 與密碼'}, status=400)
 
-            if User.objects.filter(email=email).exists():
+            if User.objects.filter(email__iexact=email).exists():
                 return JsonResponse({'message': '該 Email 已被註冊'}, status=400)
 
-            user = User.objects.create_user(
-                username=email,
-                email=email,
-                password=password
-            )
-            
-            if hasattr(user, 'nickname'):
-                user.nickname = nickname
-            if hasattr(user, 'phone'):
-                user.phone = phone
-            user.save()
+            if phone and User.objects.filter(phone=phone).exists():
+                return JsonResponse({'message': '該手機號碼已被註冊'}, status=400)
+
+            # 一次寫入全部欄位，並放進交易裡：失敗時不會留下半成品帳號
+            with transaction.atomic():
+                User.objects.create_user(
+                    username=email,
+                    email=email,
+                    password=password,
+                    nickname=nickname,
+                    phone=phone,
+                )
 
             return JsonResponse({'message': '註冊成功！'}, status=201)
 
         except Exception as e:
+            logger.exception('register failed')
             return JsonResponse({'message': f'伺服器錯誤：{str(e)}'}, status=500)
 
     return JsonResponse({'message': '不支援的請求方式'}, status=405)
@@ -44,12 +51,10 @@ def register_view(request):
 
 # 2. 登入 API
 @csrf_exempt
-@csrf_exempt
 def login_view(request):
     if request.method == 'POST':
         try:
             data = json.loads(request.body)
-            print("前端傳過來的資料內容：", data)
 
             # 增加 identifier 解析 (兼容前端各種欄位命名)
             account = (

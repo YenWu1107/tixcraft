@@ -9,7 +9,7 @@ SEED_FILE = Path(__file__).resolve().parents[2] / "seed_data.json"  # backend/ev
 
 
 class Command(BaseCommand):
-    help = "把範例活動（14 筆，含場次與票價）匯入資料庫。已存在的活動預設會略過，不會蓋掉你在後台的修改。"
+    help = "把範例活動（含場次與票價）匯入資料庫。已存在的活動預設會略過，不會蓋掉你在後台的修改。"
 
     def add_arguments(self, parser):
         parser.add_argument("--force", action="store_true", help="已存在的活動也用範例資料覆蓋（後台的修改會消失）")

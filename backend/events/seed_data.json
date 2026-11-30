@@ -1093,5 +1093,584 @@
         "price": 1600
       }
     ]
+  },
+  {
+    "slug": "jazz-winter",
+    "en": "JAZZ IN WINTER",
+    "sub": "Winter Night Session",
+    "title": "冬夜爵士之夜 2026",
+    "short_title": "",
+    "date_text": "2026.12.11（五）– 12.12（六）",
+    "starts_at": "2026-12-11",
+    "venue": "臺北國家音樂廳",
+    "region": "臺北",
+    "category": "古典與爵士",
+    "price": 900,
+    "status": "hot",
+    "note": "共 2 場",
+    "sale_at_text": "",
+    "sale_date": null,
+    "art": {
+      "bg": "#14213D",
+      "c1": "#FCA311",
+      "c2": "rgba(255,255,255,0.35)",
+      "fg": "#FFFFFF",
+      "orb": "56%",
+      "ox": "24%",
+      "oy": "10%",
+      "ring": "88%",
+      "rx": "4%",
+      "ry": "-4%"
+    },
+    "home_section": "hot",
+    "sort_order": 14,
+    "banner_image": "",
+    "about": "",
+    "address": "",
+    "organizer": "雪松音樂製作",
+    "hero_enabled": false,
+    "hero_order": 0,
+    "hero_tag": "",
+    "hero_watermark": "",
+    "hero_date_text": "",
+    "hero_image": "",
+    "hero_position": "center 30%",
+    "sessions": [
+      {
+        "date": "2026-12-11",
+        "time": "19:30",
+        "status": "hot",
+        "desc": "演出約 150 分鐘",
+        "is_extra": false,
+        "doors": "",
+        "qr_open": ""
+      },
+      {
+        "date": "2026-12-12",
+        "time": "19:30",
+        "status": "hot",
+        "desc": "演出約 150 分鐘",
+        "is_extra": false,
+        "doors": "",
+        "qr_open": ""
+      }
+    ],
+    "tiers": [
+      {
+        "key": "vip",
+        "price": 3400
+      },
+      {
+        "key": "rock",
+        "price": 2400
+      },
+      {
+        "key": "stand",
+        "price": 1900
+      },
+      {
+        "key": "upper",
+        "price": 1400
+      },
+      {
+        "key": "back",
+        "price": 900
+      }
+    ]
+  },
+  {
+    "slug": "laugh-out-loud",
+    "en": "LAUGH OUT LOUD",
+    "sub": "Christmas Eve Stand-up",
+    "title": "聖誕夜脫口秀《笑出聲》",
+    "short_title": "",
+    "date_text": "2026.12.25（五）",
+    "starts_at": "2026-12-25",
+    "venue": "臺北小巨蛋",
+    "region": "臺北",
+    "category": "脫口秀",
+    "price": 800,
+    "status": "hot",
+    "note": "",
+    "sale_at_text": "",
+    "sale_date": null,
+    "art": {
+      "bg": "#3A0CA3",
+      "c1": "#F72585",
+      "c2": "rgba(255,255,255,0.35)",
+      "fg": "#FFFFFF",
+      "orb": "56%",
+      "ox": "24%",
+      "oy": "10%",
+      "ring": "88%",
+      "rx": "4%",
+      "ry": "-4%"
+    },
+    "home_section": "hot",
+    "sort_order": 15,
+    "banner_image": "",
+    "about": "",
+    "address": "",
+    "organizer": "夜貓喜劇",
+    "hero_enabled": false,
+    "hero_order": 0,
+    "hero_tag": "",
+    "hero_watermark": "",
+    "hero_date_text": "",
+    "hero_image": "",
+    "hero_position": "center 30%",
+    "sessions": [
+      {
+        "date": "2026-12-25",
+        "time": "20:00",
+        "status": "hot",
+        "desc": "演出約 150 分鐘",
+        "is_extra": false,
+        "doors": "",
+        "qr_open": ""
+      }
+    ],
+    "tiers": [
+      {
+        "key": "vip",
+        "price": 3000
+      },
+      {
+        "key": "rock",
+        "price": 2100
+      },
+      {
+        "key": "stand",
+        "price": 1700
+      },
+      {
+        "key": "upper",
+        "price": 1200
+      },
+      {
+        "key": "back",
+        "price": 800
+      }
+    ]
+  },
+  {
+    "slug": "light-shadow",
+    "en": "LIGHT & SHADOW",
+    "sub": "Immersive Digital Art Exhibition",
+    "title": "光影之間 沉浸式數位藝術展",
+    "short_title": "",
+    "date_text": "2026.12.15（二）– 2027.02.28（日）",
+    "starts_at": "2026-12-15",
+    "venue": "臺中文化創意園區",
+    "region": "臺中",
+    "category": "展覽",
+    "price": 450,
+    "status": "hot",
+    "note": "展期至 2027.02.28",
+    "sale_at_text": "",
+    "sale_date": null,
+    "art": {
+      "bg": "#0B3D2E",
+      "c1": "#95D5B2",
+      "c2": "rgba(255,255,255,0.35)",
+      "fg": "#FFFFFF",
+      "orb": "56%",
+      "ox": "24%",
+      "oy": "10%",
+      "ring": "88%",
+      "rx": "4%",
+      "ry": "-4%"
+    },
+    "home_section": "hot",
+    "sort_order": 16,
+    "banner_image": "",
+    "about": "",
+    "address": "",
+    "organizer": "微光策展",
+    "hero_enabled": false,
+    "hero_order": 0,
+    "hero_tag": "",
+    "hero_watermark": "",
+    "hero_date_text": "",
+    "hero_image": "",
+    "hero_position": "center 30%",
+    "sessions": [
+      {
+        "date": "2026-12-15",
+        "time": "10:00",
+        "status": "hot",
+        "desc": "每場 90 分鐘・整點入場",
+        "is_extra": false,
+        "doors": "",
+        "qr_open": ""
+      },
+      {
+        "date": "2026-12-26",
+        "time": "10:00",
+        "status": "hot",
+        "desc": "每場 90 分鐘・整點入場",
+        "is_extra": false,
+        "doors": "",
+        "qr_open": ""
+      },
+      {
+        "date": "2027-01-16",
+        "time": "10:00",
+        "status": "hot",
+        "desc": "每場 90 分鐘・整點入場",
+        "is_extra": false,
+        "doors": "",
+        "qr_open": ""
+      },
+      {
+        "date": "2027-02-13",
+        "time": "10:00",
+        "status": "hot",
+        "desc": "每場 90 分鐘・整點入場",
+        "is_extra": false,
+        "doors": "",
+        "qr_open": ""
+      },
+      {
+        "date": "2027-02-28",
+        "time": "10:00",
+        "status": "hot",
+        "desc": "每場 90 分鐘・整點入場",
+        "is_extra": false,
+        "doors": "",
+        "qr_open": ""
+      }
+    ],
+    "tiers": [
+      {
+        "key": "vip",
+        "price": 1700
+      },
+      {
+        "key": "rock",
+        "price": 1200
+      },
+      {
+        "key": "stand",
+        "price": 1000
+      },
+      {
+        "key": "upper",
+        "price": 700
+      },
+      {
+        "key": "back",
+        "price": 500
+      }
+    ]
+  },
+  {
+    "slug": "aurora-orchestra",
+    "en": "AURORA",
+    "sub": "Winter Gala Concert",
+    "title": "極光交響樂團 新春音樂會",
+    "short_title": "",
+    "date_text": "2027.01.23（六）",
+    "starts_at": "2027-01-23",
+    "venue": "臺北國家音樂廳",
+    "region": "臺北",
+    "category": "古典與爵士",
+    "price": 600,
+    "status": "soon",
+    "note": "12.12 12:00 開賣",
+    "sale_at_text": "12.12（六）12:00",
+    "sale_date": "2026-12-12",
+    "art": {
+      "bg": "#1B263B",
+      "c1": "#A8DADC",
+      "c2": "rgba(255,255,255,0.35)",
+      "fg": "#FFFFFF",
+      "orb": "56%",
+      "ox": "24%",
+      "oy": "10%",
+      "ring": "88%",
+      "rx": "4%",
+      "ry": "-4%"
+    },
+    "home_section": "soon",
+    "sort_order": 17,
+    "banner_image": "",
+    "about": "",
+    "address": "",
+    "organizer": "極光樂團",
+    "hero_enabled": false,
+    "hero_order": 0,
+    "hero_tag": "",
+    "hero_watermark": "",
+    "hero_date_text": "",
+    "hero_image": "",
+    "hero_position": "center 30%",
+    "sessions": [
+      {
+        "date": "2027-01-23",
+        "time": "19:30",
+        "status": "soon",
+        "desc": "演出約 150 分鐘",
+        "is_extra": false,
+        "doors": "",
+        "qr_open": ""
+      }
+    ],
+    "tiers": [
+      {
+        "key": "vip",
+        "price": 2300
+      },
+      {
+        "key": "rock",
+        "price": 1600
+      },
+      {
+        "key": "stand",
+        "price": 1300
+      },
+      {
+        "key": "upper",
+        "price": 900
+      },
+      {
+        "key": "back",
+        "price": 600
+      }
+    ]
+  },
+  {
+    "slug": "city-hoops",
+    "en": "CITY HOOPS",
+    "sub": "Basketball Finals 2027",
+    "title": "城市籃球聯賽 總決賽",
+    "short_title": "",
+    "date_text": "2027.01.09（六）",
+    "starts_at": "2027-01-09",
+    "venue": "新莊體育館",
+    "region": "新北",
+    "category": "體育",
+    "price": 500,
+    "status": "soon",
+    "note": "12.05 12:00 開賣",
+    "sale_at_text": "12.05（六）12:00",
+    "sale_date": "2026-12-05",
+    "art": {
+      "bg": "#7F1D1D",
+      "c1": "#FCA5A5",
+      "c2": "rgba(255,255,255,0.35)",
+      "fg": "#FFFFFF",
+      "orb": "56%",
+      "ox": "24%",
+      "oy": "10%",
+      "ring": "88%",
+      "rx": "4%",
+      "ry": "-4%"
+    },
+    "home_section": "soon",
+    "sort_order": 18,
+    "banner_image": "",
+    "about": "",
+    "address": "",
+    "organizer": "城市籃球聯盟",
+    "hero_enabled": false,
+    "hero_order": 0,
+    "hero_tag": "",
+    "hero_watermark": "",
+    "hero_date_text": "",
+    "hero_image": "",
+    "hero_position": "center 30%",
+    "sessions": [
+      {
+        "date": "2027-01-09",
+        "time": "18:00",
+        "status": "soon",
+        "desc": "比賽約 120 分鐘",
+        "is_extra": false,
+        "doors": "",
+        "qr_open": ""
+      }
+    ],
+    "tiers": [
+      {
+        "key": "vip",
+        "price": 1900
+      },
+      {
+        "key": "rock",
+        "price": 1300
+      },
+      {
+        "key": "stand",
+        "price": 1100
+      },
+      {
+        "key": "upper",
+        "price": 800
+      },
+      {
+        "key": "back",
+        "price": 500
+      }
+    ]
+  },
+  {
+    "slug": "midnight-radio",
+    "en": "MIDNIGHT RADIO",
+    "sub": "Live Tour 2027",
+    "title": "午夜電台 2027 巡迴演唱會 高雄站",
+    "short_title": "",
+    "date_text": "2027.02.20（六）",
+    "starts_at": "2027-02-20",
+    "venue": "高雄巨蛋",
+    "region": "高雄",
+    "category": "演唱會",
+    "price": 1500,
+    "status": "soon",
+    "note": "01.16 12:00 開賣",
+    "sale_at_text": "01.16（六）12:00",
+    "sale_date": "2027-01-16",
+    "art": {
+      "bg": "#240046",
+      "c1": "#C77DFF",
+      "c2": "rgba(255,255,255,0.35)",
+      "fg": "#FFFFFF",
+      "orb": "56%",
+      "ox": "24%",
+      "oy": "10%",
+      "ring": "88%",
+      "rx": "4%",
+      "ry": "-4%"
+    },
+    "home_section": "soon",
+    "sort_order": 19,
+    "banner_image": "",
+    "about": "",
+    "address": "",
+    "organizer": "午夜音樂",
+    "hero_enabled": false,
+    "hero_order": 0,
+    "hero_tag": "",
+    "hero_watermark": "",
+    "hero_date_text": "",
+    "hero_image": "",
+    "hero_position": "center 30%",
+    "sessions": [
+      {
+        "date": "2027-02-20",
+        "time": "19:30",
+        "status": "soon",
+        "desc": "演出約 150 分鐘",
+        "is_extra": false,
+        "doors": "",
+        "qr_open": ""
+      }
+    ],
+    "tiers": [
+      {
+        "key": "vip",
+        "price": 5700
+      },
+      {
+        "key": "rock",
+        "price": 4000
+      },
+      {
+        "key": "stand",
+        "price": 3200
+      },
+      {
+        "key": "upper",
+        "price": 2300
+      },
+      {
+        "key": "back",
+        "price": 1500
+      }
+    ]
+  },
+  {
+    "slug": "neon-garden",
+    "en": "NEON GARDEN",
+    "sub": "Music Festival 2027",
+    "title": "霓虹花園音樂節 2027",
+    "short_title": "",
+    "date_text": "2027.03.13（六）– 03.14（日）",
+    "starts_at": "2027-03-13",
+    "venue": "臺中洲際棒球場",
+    "region": "臺中",
+    "category": "音樂節",
+    "price": 1800,
+    "status": "soon",
+    "note": "01.09 12:00 開賣",
+    "sale_at_text": "01.09（六）12:00",
+    "sale_date": "2027-01-09",
+    "art": {
+      "bg": "#003049",
+      "c1": "#F77F00",
+      "c2": "rgba(255,255,255,0.35)",
+      "fg": "#FFFFFF",
+      "orb": "56%",
+      "ox": "24%",
+      "oy": "10%",
+      "ring": "88%",
+      "rx": "4%",
+      "ry": "-4%"
+    },
+    "home_section": "soon",
+    "sort_order": 20,
+    "banner_image": "",
+    "about": "",
+    "address": "",
+    "organizer": "花園娛樂",
+    "hero_enabled": false,
+    "hero_order": 0,
+    "hero_tag": "",
+    "hero_watermark": "",
+    "hero_date_text": "",
+    "hero_image": "",
+    "hero_position": "center 30%",
+    "sessions": [
+      {
+        "date": "2027-03-13",
+        "time": "14:00",
+        "status": "soon",
+        "desc": "全天活動・多舞台",
+        "is_extra": false,
+        "doors": "",
+        "qr_open": ""
+      },
+      {
+        "date": "2027-03-14",
+        "time": "14:00",
+        "status": "soon",
+        "desc": "全天活動・多舞台",
+        "is_extra": false,
+        "doors": "",
+        "qr_open": ""
+      }
+    ],
+    "tiers": [
+      {
+        "key": "vip",
+        "price": 6800
+      },
+      {
+        "key": "rock",
+        "price": 4800
+      },
+      {
+        "key": "stand",
+        "price": 3800
+      },
+      {
+        "key": "upper",
+        "price": 2800
+      },
+      {
+        "key": "back",
+        "price": 1800
+      }
+    ]
   }
 ]

@@ -207,33 +207,6 @@
   margin-top: 4px;
 }
 
-.or {
-  display: flex;
-  align-items: center;
-  gap: 12px;
-  font-size: 13px;
-  color: var(--text-3);
-}
-
-.or span {
-  flex: 1;
-  height: 1px;
-  background: var(--line);
-}
-
-.google {
-  height: 50px;
-  border-radius: 999px;
-  border: 1px solid var(--line-strong);
-  background: var(--card);
-  color: var(--text);
-  font-size: 15px;
-  font-weight: 600;
-}
-
-.google:hover {
-  background: var(--bg);
-}
 
 .signup {
   margin: 0;
@@ -244,4 +217,18 @@
 
 .signup a {
   font-weight: 600;
+}
+
+.linkBtn {
+  border: none;
+  background: none;
+  padding: 0;
+  font: inherit;
+  font-weight: 600;
+  color: var(--blue);
+  cursor: pointer;
+}
+
+.linkBtn:hover {
+  text-decoration: underline;
 }
