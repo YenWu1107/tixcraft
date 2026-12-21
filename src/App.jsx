@@ -13,6 +13,7 @@ import Register from './pages/Register'
 import Help from './pages/Help'
 import Orders from './pages/Orders'
 import TrackerPanel from './tracker/TrackerPanel'
+import { EventsProvider } from './context/EventsContext'
 
 // 開發用的 3D 模型預覽頁（只在 npm run dev 時存在）
 const DomePreview = import.meta.env.DEV ? lazy(() => import('./pages/DomePreview')) : null
@@ -51,24 +52,34 @@ export default function App() {
     <>
     <TrackerPanel />
     <Routes>
-      <Route path="/" element={<Home />} />
-      <Route path="/search" element={<Search />} />
-      <Route path="/event" element={<Navigate to="/event/lumen" replace />} />
-      <Route path="/event/:eventId" element={<Event />} />
-      <Route path="/zone" element={<Zone />} />
-      <Route path="/quantity" element={<Quantity />} />
-      <Route path="/verify" element={<Verify />} />
-      <Route path="/login" element={<Login />} />
-      <Route path="/payment" element={<Payment />} />
-      <Route path="/success" element={<Success />} />
-      <Route path="/register" element={<Register />} />
       <Route path="/help" element={<Help />} />
       <Route path="/orders" element={<Orders />} />
-      {DomePreview && (
-        <Route path="/dev/dome" element={<Suspense fallback={null}><DomePreview /></Suspense>} />
-      )}
-      <Route path="*" element={<Home />} />
+      <Route path="*" element={<EventRoutes />} />
     </Routes>
     </>
+  )
+}
+
+function EventRoutes() {
+  return (
+    <EventsProvider>
+      <Routes>
+        <Route path="/" element={<Home />} />
+        <Route path="/search" element={<Search />} />
+        <Route path="/event" element={<Navigate to="/event/lumen" replace />} />
+        <Route path="/event/:eventId" element={<Event />} />
+        <Route path="/zone" element={<Zone />} />
+        <Route path="/quantity" element={<Quantity />} />
+        <Route path="/verify" element={<Verify />} />
+        <Route path="/login" element={<Login />} />
+        <Route path="/payment" element={<Payment />} />
+        <Route path="/success" element={<Success />} />
+        <Route path="/register" element={<Register />} />
+        {DomePreview && (
+          <Route path="/dev/dome" element={<Suspense fallback={null}><DomePreview /></Suspense>} />
+        )}
+        <Route path="*" element={<Home />} />
+      </Routes>
+    </EventsProvider>
   )
 }
