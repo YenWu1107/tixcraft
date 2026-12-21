@@ -1672,5 +1672,434 @@
         "price": 1800
       }
     ]
+  },
+  {
+    "slug": "starlight-train-musical",
+    "en": "STARLIGHT TRAIN",
+    "sub": "Original Musical 2027",
+    "title": "原創音樂劇《星夜列車》",
+    "short_title": "星夜列車",
+    "date_text": "2027.02.06（六）– 02.07（日）",
+    "starts_at": "2027-02-06",
+    "venue": "臺北表演藝術中心 大劇院",
+    "region": "臺北",
+    "category": "音樂劇",
+    "price": 900,
+    "status": "hot",
+    "note": "共 2 場",
+    "sale_at_text": "",
+    "sale_date": null,
+    "art": {
+      "bg": "#172554",
+      "c1": "#FBBF24",
+      "c2": "rgba(255,255,255,0.4)",
+      "fg": "#FFFFFF",
+      "orb": "62%",
+      "ox": "18%",
+      "oy": "10%",
+      "ring": "92%",
+      "rx": "4%",
+      "ry": "-5%"
+    },
+    "home_section": "hot",
+    "sort_order": 21,
+    "banner_image": "",
+    "about": "一列深夜出發的列車，載著旅人穿越記憶與城市。全新原創音樂劇，連續兩日於臺北演出。",
+    "address": "臺北市士林區劍潭路 1 號",
+    "organizer": "星夜製作",
+    "hero_enabled": false,
+    "hero_order": 0,
+    "hero_tag": "",
+    "hero_watermark": "",
+    "hero_date_text": "",
+    "hero_image": "",
+    "hero_position": "center 30%",
+    "sessions": [
+      {
+        "date": "2027-02-06",
+        "time": "19:30",
+        "status": "hot",
+        "desc": "演出約 140 分鐘",
+        "is_extra": false,
+        "doors": "18:45",
+        "qr_open": ""
+      },
+      {
+        "date": "2027-02-07",
+        "time": "14:30",
+        "status": "hot",
+        "desc": "演出約 140 分鐘",
+        "is_extra": false,
+        "doors": "13:45",
+        "qr_open": ""
+      }
+    ],
+    "tiers": [
+      {
+        "key": "vip",
+        "price": 3200
+      },
+      {
+        "key": "rock",
+        "price": 2600
+      },
+      {
+        "key": "stand",
+        "price": 1800
+      },
+      {
+        "key": "upper",
+        "price": 1300
+      },
+      {
+        "key": "back",
+        "price": 900
+      }
+    ]
+  },
+  {
+    "slug": "taiwan-illustration-expo-2027",
+    "en": "TAIWAN ILLUSTRATION EXPO",
+    "sub": "Art & Print Weekend",
+    "title": "臺灣插畫藝術博覽會 2027",
+    "short_title": "插畫藝術博覽會",
+    "date_text": "2027.02.12（五）– 02.15（一）",
+    "starts_at": "2027-02-12",
+    "venue": "臺北世貿一館",
+    "region": "臺北",
+    "category": "展覽",
+    "price": 350,
+    "status": "hot",
+    "note": "四日展期",
+    "sale_at_text": "",
+    "sale_date": null,
+    "art": {
+      "bg": "#3B183D",
+      "c1": "#FB7185",
+      "c2": "rgba(255,255,255,0.4)",
+      "fg": "#FFFFFF",
+      "orb": "58%",
+      "ox": "22%",
+      "oy": "12%",
+      "ring": "88%",
+      "rx": "5%",
+      "ry": "-3%"
+    },
+    "home_section": "hot",
+    "sort_order": 22,
+    "banner_image": "",
+    "about": "集結臺灣插畫家、獨立出版與原創角色品牌，展出插畫原作、印刷品與創作周邊。",
+    "address": "臺北市信義區信義路五段 5 號",
+    "organizer": "島嶼創作聯盟",
+    "hero_enabled": false,
+    "hero_order": 0,
+    "hero_tag": "",
+    "hero_watermark": "",
+    "hero_date_text": "",
+    "hero_image": "",
+    "hero_position": "center 30%",
+    "sessions": [
+      {
+        "date": "2027-02-12",
+        "time": "11:00",
+        "status": "hot",
+        "desc": "展覽開放至 18:00",
+        "is_extra": false,
+        "doors": "10:30",
+        "qr_open": ""
+      },
+      {
+        "date": "2027-02-13",
+        "time": "11:00",
+        "status": "hot",
+        "desc": "展覽開放至 18:00",
+        "is_extra": false,
+        "doors": "10:30",
+        "qr_open": ""
+      },
+      {
+        "date": "2027-02-14",
+        "time": "11:00",
+        "status": "hot",
+        "desc": "展覽開放至 18:00",
+        "is_extra": false,
+        "doors": "10:30",
+        "qr_open": ""
+      },
+      {
+        "date": "2027-02-15",
+        "time": "11:00",
+        "status": "hot",
+        "desc": "展覽開放至 17:00",
+        "is_extra": false,
+        "doors": "10:30",
+        "qr_open": ""
+      }
+    ],
+    "tiers": [
+      {
+        "key": "vip",
+        "price": 900
+      },
+      {
+        "key": "rock",
+        "price": 700
+      },
+      {
+        "key": "stand",
+        "price": 500
+      },
+      {
+        "key": "upper",
+        "price": 400
+      },
+      {
+        "key": "back",
+        "price": 350
+      }
+    ]
+  },
+  {
+    "slug": "late-night-comedy-2027",
+    "en": "LATE NIGHT COMEDY",
+    "sub": "Stand-up Showcase",
+    "title": "深夜笑聲喜劇專場",
+    "short_title": "深夜笑聲",
+    "date_text": "2027.02.27（六）",
+    "starts_at": "2027-02-27",
+    "venue": "臺北流行音樂中心 Live House D",
+    "region": "臺北",
+    "category": "脫口秀",
+    "price": 800,
+    "status": "hot",
+    "note": "18 歲以上入場",
+    "sale_at_text": "",
+    "sale_date": null,
+    "art": {
+      "bg": "#3A1F0B",
+      "c1": "#F97316",
+      "c2": "rgba(255,255,255,0.4)",
+      "fg": "#FFFFFF",
+      "orb": "60%",
+      "ox": "20%",
+      "oy": "8%",
+      "ring": "90%",
+      "rx": "4%",
+      "ry": "-5%"
+    },
+    "home_section": "hot",
+    "sort_order": 23,
+    "banner_image": "",
+    "about": "四位喜劇演員帶來全新段子，單場演出約 100 分鐘，適合想輕鬆度過週末夜晚的觀眾。",
+    "address": "臺北市南港區市民大道八段 99 號",
+    "organizer": "笑點俱樂部",
+    "hero_enabled": false,
+    "hero_order": 0,
+    "hero_tag": "",
+    "hero_watermark": "",
+    "hero_date_text": "",
+    "hero_image": "",
+    "hero_position": "center 30%",
+    "sessions": [
+      {
+        "date": "2027-02-27",
+        "time": "20:00",
+        "status": "hot",
+        "desc": "演出約 100 分鐘・18 歲以上",
+        "is_extra": false,
+        "doors": "19:15",
+        "qr_open": ""
+      }
+    ],
+    "tiers": [
+      {
+        "key": "vip",
+        "price": 1800
+      },
+      {
+        "key": "rock",
+        "price": 1400
+      },
+      {
+        "key": "stand",
+        "price": 1100
+      },
+      {
+        "key": "upper",
+        "price": 900
+      },
+      {
+        "key": "back",
+        "price": 800
+      }
+    ]
+  },
+  {
+    "slug": "spring-jazz-week-2027",
+    "en": "SPRING JAZZ WEEK",
+    "sub": "Live in Taipei",
+    "title": "春日爵士週 2027",
+    "short_title": "春日爵士週",
+    "date_text": "2027.03.06（六）– 03.07（日）",
+    "starts_at": "2027-03-06",
+    "venue": "臺北國際會議中心 TICC",
+    "region": "臺北",
+    "category": "古典與爵士",
+    "price": 700,
+    "status": "soon",
+    "note": "01.10 12:00 開賣",
+    "sale_at_text": "01.10（日）12:00",
+    "sale_date": "2027-01-10",
+    "art": {
+      "bg": "#12343B",
+      "c1": "#5EEAD4",
+      "c2": "rgba(255,255,255,0.4)",
+      "fg": "#FFFFFF",
+      "orb": "60%",
+      "ox": "18%",
+      "oy": "12%",
+      "ring": "90%",
+      "rx": "4%",
+      "ry": "-4%"
+    },
+    "home_section": "soon",
+    "sort_order": 24,
+    "banner_image": "",
+    "about": "兩日爵士現場演出，邀請多組樂手帶來經典標準曲與全新編曲。",
+    "address": "臺北市信義區信義路五段 1 號",
+    "organizer": "春日音樂節製作委員會",
+    "hero_enabled": false,
+    "hero_order": 0,
+    "hero_tag": "",
+    "hero_watermark": "",
+    "hero_date_text": "",
+    "hero_image": "",
+    "hero_position": "center 30%",
+    "sessions": [
+      {
+        "date": "2027-03-06",
+        "time": "19:00",
+        "status": "soon",
+        "desc": "演出約 120 分鐘",
+        "is_extra": false,
+        "doors": "18:15",
+        "qr_open": ""
+      },
+      {
+        "date": "2027-03-07",
+        "time": "19:00",
+        "status": "soon",
+        "desc": "演出約 120 分鐘",
+        "is_extra": false,
+        "doors": "18:15",
+        "qr_open": ""
+      }
+    ],
+    "tiers": [
+      {
+        "key": "vip",
+        "price": 2800
+      },
+      {
+        "key": "rock",
+        "price": 2100
+      },
+      {
+        "key": "stand",
+        "price": 1500
+      },
+      {
+        "key": "upper",
+        "price": 1000
+      },
+      {
+        "key": "back",
+        "price": 700
+      }
+    ]
+  },
+  {
+    "slug": "island-football-cup-2027",
+    "en": "ISLAND FOOTBALL CUP",
+    "sub": "Championship Finals",
+    "title": "島嶼足球盃 2027 冠軍決賽",
+    "short_title": "足球盃決賽",
+    "date_text": "2027.03.20（六）– 03.21（日）",
+    "starts_at": "2027-03-20",
+    "venue": "新莊體育場",
+    "region": "新北",
+    "category": "體育",
+    "price": 450,
+    "status": "soon",
+    "note": "01.24 12:00 開賣",
+    "sale_at_text": "01.24（日）12:00",
+    "sale_date": "2027-01-24",
+    "art": {
+      "bg": "#12351F",
+      "c1": "#A3E635",
+      "c2": "rgba(255,255,255,0.4)",
+      "fg": "#FFFFFF",
+      "orb": "60%",
+      "ox": "20%",
+      "oy": "10%",
+      "ring": "88%",
+      "rx": "5%",
+      "ry": "-4%"
+    },
+    "home_section": "soon",
+    "sort_order": 25,
+    "banner_image": "",
+    "about": "兩日賽程決出本屆冠軍，包含季軍賽與冠軍賽。",
+    "address": "新北市新莊區和興街 66 號",
+    "organizer": "島嶼足球聯盟",
+    "hero_enabled": false,
+    "hero_order": 0,
+    "hero_tag": "",
+    "hero_watermark": "",
+    "hero_date_text": "",
+    "hero_image": "",
+    "hero_position": "center 30%",
+    "sessions": [
+      {
+        "date": "2027-03-20",
+        "time": "16:00",
+        "status": "soon",
+        "desc": "季軍賽・比賽約 100 分鐘",
+        "is_extra": false,
+        "doors": "14:30",
+        "qr_open": ""
+      },
+      {
+        "date": "2027-03-21",
+        "time": "18:00",
+        "status": "soon",
+        "desc": "冠軍賽・比賽約 100 分鐘",
+        "is_extra": false,
+        "doors": "16:30",
+        "qr_open": ""
+      }
+    ],
+    "tiers": [
+      {
+        "key": "vip",
+        "price": 1800
+      },
+      {
+        "key": "rock",
+        "price": 1200
+      },
+      {
+        "key": "stand",
+        "price": 900
+      },
+      {
+        "key": "upper",
+        "price": 650
+      },
+      {
+        "key": "back",
+        "price": 450
+      }
+    ]
   }
 ]
