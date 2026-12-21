@@ -1,4 +1,7 @@
 .bar {
+  position: sticky;
+  top: 0;
+  z-index: 30;
   background: var(--card);
   border-bottom: 1px solid var(--fill);
 }

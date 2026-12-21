@@ -65,11 +65,11 @@ export default function Zone() {
           <div className={styles.mapHead}>
             <div>
               <h1 id="map-title" className={styles.h1}>選擇票區</h1>
-              <p className={styles.lead}>點 3D 模型或右側清單都可以選，顏色代表票價。</p>
+              <p className={styles.lead}>點 3D 模型或右側清單都可以選；每個票區按鈕會標示票價與目前票況。</p>
             </div>
             <span className={styles.fixedHint}>
               <Icon name="info" size={15} />
-              可切換視角，游標移到區塊上可查看票況
+              可用清單直接選區；3D 模型協助比較座位與舞台位置
             </span>
           </div>
 
@@ -179,11 +179,14 @@ export default function Zone() {
 
           <div className={styles.summary}>
             <div className={styles.summaryRow}>
-              <span className={styles.summaryLabel}>已選票區</span>
+              <span className={styles.summaryLabel}>目前選擇</span>
               <span className={styles.summaryValue}>
                 {zoneName(zone)} {tier.name}・NT${formatPrice(tier.price)}
               </span>
             </div>
+            <p className={styles.availability}>
+              {zone.left ? `此區目前剩餘 ${zone.left} 席。` : '此區目前有票；實際可售數量以進入下一步時為準。'}
+            </p>
             <Link to="/quantity" className="btn-primary" {...navClick('next_quantity')}>
               下一步：選擇張數
               <Icon name="chevronRight" size={18} strokeWidth={2} />

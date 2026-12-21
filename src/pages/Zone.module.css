@@ -138,12 +138,7 @@
   display: flex;
   flex-direction: column;
   gap: 18px;
-  /* 固定在畫面內：高度 = 視窗高度扣掉頂部導覽、購票進度列與留白，
-     確保一進頁面就看得到底部的「下一步」按鈕 */
-  position: sticky;
-  top: calc(var(--header-h) + 24px);
-  max-height: calc(100vh - 210px);
-  min-height: 460px;
+  min-height: 0;
 }
 
 .listHead {
@@ -165,13 +160,9 @@
   gap: 18px;
   flex: 1;
   min-height: 0;
-  overflow-y: auto;
-  overscroll-behavior: contain;
-  /* 讓按鈕的陰影與外框不被捲動區裁掉 */
-  margin: -8px -8px 0;
-  padding: 8px 8px 4px;
-  /* 上下邊緣淡出，提示還可以捲動 */
-  mask-image: linear-gradient(180deg, transparent 0, #000 12px, #000 calc(100% - 16px), transparent 100%);
+  overflow: visible;
+  margin: 0;
+  padding: 0;
 }
 
 .tierHead {
@@ -263,10 +254,15 @@
 }
 
 .summary {
+  position: sticky;
+  bottom: 0;
   flex: 0 0 auto;
-  margin-top: 4px;
-  padding-top: 18px;
+  margin: 4px -24px -24px;
+  padding: 16px 24px 20px;
   border-top: 1px solid var(--line-soft);
+  background: var(--card);
+  border-radius: 0 0 28px 28px;
+  box-shadow: 0 -8px 20px rgba(0, 0, 0, 0.06);
   display: flex;
   flex-direction: column;
   gap: 12px;
@@ -289,27 +285,15 @@
   font-weight: 700;
 }
 
+.availability {
+  margin: -6px 0 0;
+  color: var(--text-3);
+  font-size: 13px;
+  line-height: 1.5;
+}
+
 /* 窄螢幕：票區清單排到 3D 模型下方，改成整頁捲動，
    「已選票區＋下一步」黏在視窗底部 */
 @media (max-width: 1040px) {
-  .listCard {
-    position: static;
-    max-height: none;
-    min-height: 0;
-  }
-
-  .tiers {
-    overflow: visible;
-    mask-image: none;
-  }
-
-  .summary {
-    position: sticky;
-    bottom: 0;
-    margin: 4px -24px -24px;
-    padding: 16px 24px 20px;
-    background: var(--card);
-    border-radius: 0 0 28px 28px;
-    box-shadow: 0 -8px 20px rgba(0, 0, 0, 0.06);
-  }
+  .listCard { position: static; }
 }

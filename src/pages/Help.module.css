@@ -1,0 +1,10 @@
+.page { min-height: 100vh; display: flex; flex-direction: column; }
+.main { width: min(900px, 100%); margin: 0 auto; padding: 56px var(--gutter) 72px; flex: 1; }
+.eyebrow { margin: 0 0 8px; color: var(--blue); font-size: 13px; font-weight: 700; letter-spacing: .08em; }
+.title { margin: 0; font-size: clamp(30px, 4vw, 42px); }
+.lead { margin: 12px 0 28px; color: var(--text-3); }
+.list { display: grid; gap: 12px; }
+.item { padding: 20px 22px; border: 1px solid var(--line); border-radius: 16px; background: var(--card); }
+.item summary { cursor: pointer; font-size: 17px; font-weight: 650; }
+.item p { margin: 14px 0 0; color: var(--text-2); line-height: 1.75; }
+.more { margin-top: 28px; color: var(--text-3); }

@@ -1,9 +1,10 @@
-import { useState } from 'react'
+import { useEffect, useState } from 'react'
+import { Link } from 'react-router-dom'
 import SiteHeader from '../components/SiteHeader'
 import PurchaseBar from '../components/PurchaseBar'
 import Icon from '../components/Icon'
 import { useEventData } from '../data/catalog'
-import { getZone, seatText } from '../data/lumen'
+import { getZone, getTier, seatText } from '../data/lumen'
 import { usePurchase } from '../context/PurchaseContext'
 import styles from './Success.module.css'
 
@@ -39,6 +40,20 @@ export default function Success() {
   const [copied, setCopied] = useState(false)
   const session = getSession(sessionId)
   const zone = getZone(zoneId)
+  const tier = getTier(zone.tier)
+
+  useEffect(() => {
+    try {
+      localStorage.setItem('tixcraft-last-demo-order', JSON.stringify({
+        orderNo: ORDER_NO,
+        eventTitle: event.title,
+        session: session.label,
+        zone: `${zone.id} 區・${tier.name}`,
+        qty,
+        total: tier.price * qty,
+      }))
+    } catch { /* 儲存失敗時仍可檢視成功頁 */ }
+  }, [event.title, qty, session.label, tier.name, tier.price, zone.id])
 
   const copy = async () => {
     try {
@@ -84,7 +99,7 @@ export default function Success() {
             </button>
           </div>
           <div className={styles.actions}>
-            <a href="#" className={`btn-primary ${styles.primary}`}>查看我的票券</a>
+            <Link to="/orders" className={`btn-primary ${styles.primary}`}>查看我的票券</Link>
             <button type="button" onClick={() => downloadIcs(session, event)} className={styles.secondary}>
               <Icon name="calendar" size={18} />
               加入行事曆

@@ -10,6 +10,8 @@ import Login from './pages/Login'
 import Payment from './pages/Payment'
 import Success from './pages/Success'
 import Register from './pages/Register'
+import Help from './pages/Help'
+import Orders from './pages/Orders'
 import TrackerPanel from './tracker/TrackerPanel'
 
 // 開發用的 3D 模型預覽頁（只在 npm run dev 時存在）
@@ -26,6 +28,8 @@ const TITLES = {
   '/login': '登入提示',
   '/payment': '付款',
   '/success': '購票成功',
+  '/help': '常見問題',
+  '/orders': '訂單查詢',
 }
 
 // 換頁時回到頂端；網址帶 #錨點 時捲到該區塊
@@ -58,6 +62,8 @@ export default function App() {
       <Route path="/payment" element={<Payment />} />
       <Route path="/success" element={<Success />} />
       <Route path="/register" element={<Register />} />
+      <Route path="/help" element={<Help />} />
+      <Route path="/orders" element={<Orders />} />
       {DomePreview && (
         <Route path="/dev/dome" element={<Suspense fallback={null}><DomePreview /></Suspense>} />
       )}

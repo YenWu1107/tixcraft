@@ -59,6 +59,23 @@ export default function Home() {
           ))}
         </div>
 
+        {/* 將公告提到活動清單之前，減少使用者往下找重要消息的距離 */}
+        <section id="news" aria-labelledby="news-title" className={styles.news}>
+          <div className={styles.sectionHead} style={{ marginBottom: 8 }}>
+            <h2 id="news-title" className={styles.newsTitle}>最新消息</h2>
+            <a href="#news" className={styles.more}>全部公告 ›</a>
+          </div>
+          <div className={styles.newsGrid}>
+            {NEWS.map((n) => (
+              <a key={n.title} href="#news" className={styles.newsItem}>
+                <span className={`${styles.tag} ${NEWS_TAGS[n.tag].className}`}>{NEWS_TAGS[n.tag].label}</span>
+                <span className={styles.newsText}>{n.title}</span>
+                <span className={styles.newsDate}>{n.date}</span>
+              </a>
+            ))}
+          </div>
+        </section>
+
         <section aria-labelledby="hot-title" className={styles.section}>
           <div className={styles.sectionHead}>
             <h2 id="hot-title" className={styles.sectionTitle}>熱賣中</h2>
@@ -79,23 +96,6 @@ export default function Home() {
           </div>
           <div className={styles.grid}>
             {soonEvents.map((e) => <EventCard key={e.id} event={e} variant="upcoming" />)}
-          </div>
-        </section>
-
-        {/* 公告依重要程度分級，以標籤區分 */}
-        <section id="news" aria-labelledby="news-title" className={styles.news}>
-          <div className={styles.sectionHead} style={{ marginBottom: 8 }}>
-            <h2 id="news-title" className={styles.newsTitle}>最新消息</h2>
-            <a href="#" className={styles.more}>全部公告 ›</a>
-          </div>
-          <div className={styles.newsGrid}>
-            {NEWS.map((n) => (
-              <a key={n.title} href="#" className={styles.newsItem}>
-                <span className={`${styles.tag} ${NEWS_TAGS[n.tag].className}`}>{NEWS_TAGS[n.tag].label}</span>
-                <span className={styles.newsText}>{n.title}</span>
-                <span className={styles.newsDate}>{n.date}</span>
-              </a>
-            ))}
           </div>
         </section>
 
